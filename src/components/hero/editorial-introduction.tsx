@@ -133,7 +133,7 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
               //   className="featured-artwork"
               // />
             )}
-            <p className="mt-3 text-xs text-muted-foreground">Selected identity</p>
+            {/* <p className="mt-3 text-xs text-muted-foreground">Selected identity</p> */}
           </div>
         </div>
 
