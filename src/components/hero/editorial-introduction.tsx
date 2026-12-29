@@ -64,7 +64,7 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
 
           <div className="intro-portrait">
             {portrait?.url ? (
-              <div className="aspect-[3/4] w-full overflow-hidden border border-border bg-secondary">
+              <div className="aspect-[4/5] w-full overflow-hidden border border-border bg-secondary">
                 <img
                   src={portrait.url}
                   alt={portrait.alt}
