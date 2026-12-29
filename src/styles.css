@@ -343,11 +343,19 @@
     position: relative;
     z-index: 3;
   } */
-  .intro-artwork {
+  /* .intro-artwork {
     grid-column: 7 / 10;
     grid-row: 1;
     width: 100%;
     margin-top: 13.5rem;
+    position: relative;
+    z-index: 3;
+  } */
+  .intro-artwork {
+    grid-column: 6 / 9;
+    grid-row: 1;
+    width: 85%;
+    margin-top: 18rem;
     position: relative;
     z-index: 3;
   }
