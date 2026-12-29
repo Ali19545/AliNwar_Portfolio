@@ -351,8 +351,8 @@ export function ServicesManager({
       title: "",
       description: "",
       deliverables: [],
-      category_slug: "",
-      image_url: "",
+      // category_slug: "",
+      // image_url: "",
       sort_order: services.length,
       is_active: true,
     });
@@ -424,14 +424,14 @@ export function ServicesManager({
                 onChange={(e) => setEditing({ ...editing, title: e.target.value })}
               />
             </div>
-            <div className="space-y-2">
+            {/* <div className="space-y-2">
               <Label>Linked Category Slug (Optional)</Label>
               <Input
                 placeholder="e.g. logos"
                 value={editing.category_slug}
                 onChange={(e) => setEditing({ ...editing, category_slug: e.target.value })}
               />
-            </div>
+            </div> */}
           </div>
 
           <div className="space-y-2">
@@ -461,12 +461,12 @@ export function ServicesManager({
             />
           </div>
 
-          <MediaUploader
+          {/* <MediaUploader
             label="Service Image (Optional)"
             folder="services"
             value={editing.image_url}
             onChange={(url) => setEditing({ ...editing, image_url: url })}
-          />
+          /> */}
 
           <label className="flex items-center gap-2.5 text-sm">
             <input
