@@ -8,13 +8,13 @@ Contemporary editorial, asymmetric, minimal, and typography-led. Do not introduc
 
 The five supplied sRGB colors are represented as OKLCH tokens in `src/styles.css`:
 
-| Role | Color |
-| --- | --- |
-| Primary / brand | Deep navy `#101D3A` |
-| Foreground | Near black `#111111` |
-| Background | Pure white `#FFFFFF` |
-| Secondary / soft section | Off-white `#F5F5F7` |
-| Muted foreground | Muted blue `#526789` |
+| Role                     | Color                |
+| ------------------------ | -------------------- |
+| Primary / brand          | Deep navy `#101D3A`  |
+| Foreground               | Near black `#111111` |
+| Background               | Pure white `#FFFFFF` |
+| Secondary / soft section | Off-white `#F5F5F7`  |
+| Muted foreground         | Muted blue `#526789` |
 
 Use semantic utilities, never individual hardcoded colors. `.dark` changes a section to a navy canvas with white foreground and lighter muted text. Borders are palette-derived mixes. Popovers and accent states inherit the appropriate section palette.
 
@@ -42,6 +42,7 @@ Use short color/border transitions and smooth in-page navigation. Reduced-motion
 `EditorialIntroduction` accepts `HeroContent`, including separate optional `portrait` and `artwork` values using the existing `PortfolioImage` contract. Pass real assets when supplied; until then, keep the clearly labeled placeholders. Never fabricate Ali’s portrait or artwork. Initial images load eagerly with high priority; subsequent image frames default to lazy loading.
 
 Future content management must store these two image references separately and pass them into the composition. No upload or admin controls exist yet. Hero wording and biography are now the client’s exact supplied text; service descriptions and the short creative-approach text remain drafts. Explore My Work now scrolls to Selected Work; contact retains its honest stage notice.
+
 ## Selected Work
 
 The gallery uses a twelve-column editorial grid with record-configured five/seven-column visual weights, square, 4:3, 16:9 and 4:5 image compositions, and a single column on phones. Categories are record-driven controls with wrapping touch targets, visible keyboard focus, pressed state and a live result count. Image dimensions reserve space; covers load lazily and retain their proportions. All temporary records and generated covers are visibly marked fictional samples, not Ali’s client work. Each card currently toggles a project-specific inline case-study stage notice; no case-study modal exists.

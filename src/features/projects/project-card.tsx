@@ -20,23 +20,27 @@ export function ProjectCard({
         aria-label={`Preview ${project.title} case study`}
         aria-haspopup="dialog"
       >
-        {project.cover && <span className={`project-cover project-cover-${project.composition ?? "landscape"}`}>
-          <img
-            src={project.cover.url}
-            alt={project.cover.alt}
-            width={project.cover.width ?? 1200}
-            height={project.cover.height ?? 900}
-            loading="lazy"
-          />
-          {project.isSample && <span className="project-sample eyebrow">Fictional sample</span>}
-        </span>}
+        {project.cover && (
+          <span className={`project-cover project-cover-${project.composition ?? "landscape"}`}>
+            <img
+              src={project.cover.url}
+              alt={project.cover.alt}
+              width={project.cover.width ?? 1200}
+              height={project.cover.height ?? 900}
+              loading="lazy"
+            />
+            {project.isSample && <span className="project-sample eyebrow">Fictional sample</span>}
+          </span>
+        )}
         <span className="mt-5 flex items-start justify-between gap-4">
           <span className="min-w-0">
             <span className="block font-display text-2xl tracking-tight">{project.title}</span>
-            {(labels.length > 0 || project.year != null) && <span className="mt-2 block text-xs text-muted-foreground">
-              {labels.map((category) => category.name).join(" / ")}
-              {project.year != null && `${labels.length ? " — " : ""}${project.year}`}
-            </span>}
+            {(labels.length > 0 || project.year != null) && (
+              <span className="mt-2 block text-xs text-muted-foreground">
+                {labels.map((category) => category.name).join(" / ")}
+                {project.year != null && `${labels.length ? " — " : ""}${project.year}`}
+              </span>
+            )}
           </span>
           <span className="project-arrow" aria-hidden="true">
             ↗

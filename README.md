@@ -22,24 +22,24 @@ Lovable supervises the preview server. Do not start a second server in the edito
 
 ## Module boundaries
 
-| Location | Responsibility |
-| --- | --- |
-| `src/routes` | Thin route entry points, route metadata, root layout and error handling |
-| `src/components/ui` | Existing reusable UI primitives |
-| `src/components/layout` | Public shell, navigation, section containers and footer |
-| `src/components/hero` | Asymmetric opening composition with separate image props |
-| `src/components/about` | Biography, specialization and creative approach |
-| `src/components/services` | Data-driven editorial service rows |
-| `src/components/design-system` | Image frames, project/service specimens, fields and status indicators |
-| `src/features/projects` | Project contracts, separate sample records, category filtering, reusable gallery and cards |
-| `src/features/categories/types.ts` | Dynamic category contract |
-| `src/features/services/types.ts` | Editable service contract |
-| `src/features/site-settings/types.ts` | Public editable settings contract; no secrets |
-| `src/features/site-settings/public-content.ts` | Typed hero/About content and initial service descriptions for later database integration |
-| `src/types/media.ts` | Shared image presentation contract |
-| `src/lib` | Existing utilities and error reporting; future data access |
-| `src/styles.css` | Semantic palette, typography, radius and focus tokens |
-| `src/test` | Tests outside the route directory |
+| Location                                       | Responsibility                                                                             |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------ |
+| `src/routes`                                   | Thin route entry points, route metadata, root layout and error handling                    |
+| `src/components/ui`                            | Existing reusable UI primitives                                                            |
+| `src/components/layout`                        | Public shell, navigation, section containers and footer                                    |
+| `src/components/hero`                          | Asymmetric opening composition with separate image props                                   |
+| `src/components/about`                         | Biography, specialization and creative approach                                            |
+| `src/components/services`                      | Data-driven editorial service rows                                                         |
+| `src/components/design-system`                 | Image frames, project/service specimens, fields and status indicators                      |
+| `src/features/projects`                        | Project contracts, separate sample records, category filtering, reusable gallery and cards |
+| `src/features/categories/types.ts`             | Dynamic category contract                                                                  |
+| `src/features/services/types.ts`               | Editable service contract                                                                  |
+| `src/features/site-settings/types.ts`          | Public editable settings contract; no secrets                                              |
+| `src/features/site-settings/public-content.ts` | Typed hero/About content and initial service descriptions for later database integration   |
+| `src/types/media.ts`                           | Shared image presentation contract                                                         |
+| `src/lib`                                      | Existing utilities and error reporting; future data access                                 |
+| `src/styles.css`                               | Semantic palette, typography, radius and focus tokens                                      |
+| `src/test`                                     | Tests outside the route directory                                                          |
 
 Domain types describe presentation, not a finalized database schema. IDs are opaque strings; category names and project counts must come from content. There is no repository or persistence layer yet. TypeScript contracts do not replace future runtime validation.
 
