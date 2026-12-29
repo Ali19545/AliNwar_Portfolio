@@ -32,12 +32,13 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
             </div> */}
             <div className="mt-8 flex flex-wrap gap-3 hero-actions">
               <Button asChild>
-                <a href="#contact">
+                
+                <a href="contact">
                   {content.secondaryCta} <span aria-hidden="true">↗</span>
                 </a>
               </Button>
               <Button variant="outline" asChild>
-                <a href="#work">
+                <a href="work">
                   {content.primaryCta}
                 </a>
               </Button>
