@@ -39,7 +39,7 @@ export function CategoriesManager({
     setError(null);
     setEditing({
       name: "",
-      slug: "",
+      // slug: "",
       description: "",
       sort_order: categories.length,
       is_active: true,
@@ -183,14 +183,14 @@ export function CategoriesManager({
                 onChange={(e) => setEditing({ ...editing, name: e.target.value })}
               />
             </div>
-            <div className="space-y-2">
+            {/* <div className="space-y-2">
               <Label>URL Slug</Label>
               <Input
                 placeholder="auto-generated-slug"
                 value={editing.slug}
                 onChange={(e) => setEditing({ ...editing, slug: e.target.value })}
               />
-            </div>
+            </div> */}
           </div>
 
           <div className="space-y-2">
