@@ -11,7 +11,7 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
     <section id="introduction" aria-label="Introduction">
       <Container className="intro-section">
         <div className="flex flex-wrap items-center justify-between gap-4">
-          <p className="eyebrow">Ali Nwar / Logo & visual identity</p>
+          <p className="eyebrow">Ali Nwar</p>
           <StatusIndicator>Available for new projects</StatusIndicator>
         </div>
         <div className="intro-composition">
