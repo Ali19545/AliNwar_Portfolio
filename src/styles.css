@@ -295,7 +295,7 @@ z-index:
 .heading-display {
     font-family: var(--font-heading);
     letter-spacing: -.065em;
-    font-size: clamp(3.25rem, 9.8vw, 8rem);
+    font-size: clamp(3.25rem, 7.8vw, 8rem);
     font-weight: 500;
     line-height: .99;
 }
