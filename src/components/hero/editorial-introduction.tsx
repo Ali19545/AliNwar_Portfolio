@@ -2,7 +2,7 @@ import { Container } from "@/components/layout/section";
 import { ImageFrame } from "@/components/design-system/image-frame";
 import { StatusIndicator } from "@/components/design-system/primitives";
 import { Button } from "@/components/ui/button";
-import { Link } from "@tanstack/react-router";
+// import { Link } from "@tanstack/react-router";
 import type { HeroContent } from "@/features/site-settings/public-content";
 
 export function EditorialIntroduction({ content }: { content: HeroContent }) {
@@ -30,15 +30,32 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
                 </Link>
               </Button>
             </div> */}
-            <div className="mt-8 flex flex-wrap gap-3 hero-actions">
+                        <div className="mt-8 flex flex-wrap gap-3 hero-actions">
               <Button asChild>
-                
-                <a href="contact">
+                <a
+                  href="#contact"
+                  onClick={(e) => {
+                    const el = document.getElementById("contact");
+                    if (el) {
+                      e.preventDefault();
+                      el.scrollIntoView({ behavior: "smooth" });
+                    }
+                  }}
+                >
                   {content.secondaryCta} <span aria-hidden="true">↗</span>
                 </a>
               </Button>
               <Button variant="outline" asChild>
-                <a href="work">
+                <a
+                  href="#work"
+                  onClick={(e) => {
+                    const el = document.getElementById("work");
+                    if (el) {
+                      e.preventDefault();
+                      el.scrollIntoView({ behavior: "smooth" });
+                    }
+                  }}
+                >
                   {content.primaryCta}
                 </a>
               </Button>
