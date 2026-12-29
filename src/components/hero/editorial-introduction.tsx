@@ -18,7 +18,7 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
           <div className="intro-type">
             <h1 className="heading-display hero-heading">{content.heading}</h1>
             <p className="intro-description">{content.description}</p>
-             <div className="mt-8 flex flex-wrap gap-3 hero-actions">
+             {/* <div className="mt-8 flex flex-wrap gap-3 hero-actions">
               <Button asChild>
                 <Link to="/" hash="contact" search={{}}>
                   {content.secondaryCta} <span aria-hidden="true">↗</span>
@@ -28,6 +28,18 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
                 <Link to="/" hash="work" search={{}}>
                   {content.primaryCta}
                 </Link>
+              </Button>
+            </div> */}
+            <div className="mt-8 flex flex-wrap gap-3 hero-actions">
+              <Button asChild>
+                <a href="#contact">
+                  {content.secondaryCta} <span aria-hidden="true">↗</span>
+                </a>
+              </Button>
+              <Button variant="outline" asChild>
+                <a href="#work">
+                  {content.primaryCta}
+                </a>
               </Button>
             </div>
           </div>
