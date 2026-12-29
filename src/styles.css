@@ -238,13 +238,20 @@
 
 /* Typography */
 
-.intro-type {
+/* .intro-type {
     z-index: 2;
     pointer-events: none;
     grid-area: 1 / 1 / auto / 9;
     padding-top: 2rem;
     position: relative;
-}
+} */
+  .intro-type {
+grid-column: 1 / 8;
+grid-row: 1;
+padding-top: 1rem;
+position: relative;
+z-index:
+  }
 
  .intro-description {
     max-width: 23rem;
