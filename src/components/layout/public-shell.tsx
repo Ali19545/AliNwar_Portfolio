@@ -102,9 +102,6 @@ export function PublicShell({
 
   return (
     <div className="min-h-screen overflow-x-clip">
-      <a className="skip-link" href="#main-content">
-        Skip to content
-      </a>
       <header className="sticky top-0 z-30 border-b border-border bg-background/95 backdrop-blur-sm">
         <Container className="site-header">
           <Link
