@@ -181,7 +181,7 @@ export function SiteSettingsManager({
               onChange={(e) => setForm({ ...form, about_content: e.target.value })}
             />
           </div>
-          <div className="grid gap-5 sm:grid-cols-2">
+          {/* <div className="grid gap-5 sm:grid-cols-2">
             <div className="space-y-2">
               <Label>Specialization</Label>
               <Input
@@ -196,7 +196,7 @@ export function SiteSettingsManager({
                 onChange={(e) => setForm({ ...form, about_approach: e.target.value })}
               />
             </div>
-          </div>
+          </div> */}
           <MediaUploader
             label="About Section Designer Portrait"
             folder="about"
