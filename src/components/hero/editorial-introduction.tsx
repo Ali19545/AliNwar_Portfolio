@@ -126,12 +126,12 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
                 />
               </div>
             ) : (
-              <ImageFrame
-                label="Featured artwork"
-                ratio="square"
-                priority
-                className="featured-artwork"
-              />
+              // <ImageFrame
+              //   label="Featured artwork"
+              //   ratio="square"
+              //   priority
+              //   className="featured-artwork"
+              // />
             )}
             <p className="mt-3 text-xs text-muted-foreground">Selected identity</p>
           </div>
