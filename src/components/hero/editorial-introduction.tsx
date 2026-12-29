@@ -73,7 +73,7 @@ import { Link } from "@tanstack/react-router";
 import type { HeroContent } from "@/features/site-settings/public-content";
 
 export function EditorialIntroduction({ content }: { content: HeroContent }) {
-  const { portrait, artwork } = content;
+  const { portrait } = content;
   return (
     <section id="introduction" aria-label="Introduction">
       <Container className="intro-section">
@@ -112,41 +112,25 @@ export function EditorialIntroduction({ content }: { content: HeroContent }) {
             ) : (
               <ImageFrame label="Designer portrait" priority />
             )}
-            {/* <p className="mt-3 text-xs text-muted-foreground">The designer</p> */}
-          </div>
-
-          <div className="intro-artwork">
-            {artwork?.url ? (
-              <div className="featured-artwork aspect-square w-full overflow-hidden border border-border">
-                <img
-                  src={artwork.url}
-                  alt={artwork.alt}
-                  className="h-full w-full object-cover object-center"
-                  loading="eager"
-                />
-              </div>
-            ) : (
-              // <ImageFrame
-              //   label="Featured artwork"
-              //   ratio="square"
-              //   priority
-              //   className="featured-artwork"
-              // />
-            )}
-            {/* <p className="mt-3 text-xs text-muted-foreground">Selected identity</p> */}
+            <p className="mt-3 text-xs text-muted-foreground">01 / The designer</p>
           </div>
         </div>
 
-        {/* <div className="intro-baseline">
+        <div className="intro-baseline">
           <p className="eyebrow text-muted-foreground">Form. Meaning. Identity.</p>
-          {(!portrait || !artwork) && (
+          {!portrait && (
             <p className="max-w-sm text-xs leading-6 text-muted-foreground">
               An opening composition in progress.
               <br />
-              Portrait and artwork await Ali’s original assets.
+              Portrait awaits Ali’s original asset.
             </p>
           )}
-        </div> */}
+        </div>
+      </Container>
+    </section>
+  );
+}
+
       </Container>
     </section>
   );
